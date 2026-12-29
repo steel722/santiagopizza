@@ -1,0 +1,56 @@
+TORO LOCO - VERSION WEB PARA GITHUB PAGES
+Pinadeveloper
+
+ESTO ES EL JUEGO EXPORTADO DE GODOT PARA JUGAR EN EL NAVEGADOR,
+SIN DESCARGAR. LA INTRO YA VA SIN VOZ.
+
+PASOS PARA PUBLICARLO EN TU GITHUB:
+1. En GitHub crea un repositorio nuevo, publico, llamado: toro-loco
+2. Descomprime este zip y sube TODOS los archivos a la raiz del
+   repositorio (Add file > Upload files, arrastras todo).
+   El index.html tiene que quedar en la raiz, no dentro de una carpeta.
+3. En el repositorio ve a Settings > Pages.
+4. En "Build and deployment" elige: Deploy from a branch.
+   Branch: main, carpeta: / (root). Dale Save.
+5. Espera 1 o 2 minutos. Tu juego queda en:
+   https://TU-USUARIO.github.io/toro-loco/
+
+NOTAS:
+- Pesa 72 MB en total; la primera vez que alguien entra tarda
+  un poco en cargar, despues el navegador lo guarda en cache.
+- Para actualizar el juego despues, se reemplazan estos archivos
+  por los de la nueva exportacion.
+
+ACTUALIZACION v2 (2026-12-19): PANTALLA COMPLETA EN TELEFONO
+- El juego ahora llena todo el ancho en telefonos horizontales,
+  sin franjas negras a los lados.
+- Pedales, boton de fuego y relojes mas grandes.
+- Se puede anadir a la pantalla de inicio como app: abre en
+  horizontal sin la barra del navegador.
+ARCHIVOS QUE CAMBIARON (solo estos hay que reemplazar en GitHub):
+index.html, index.pck, index.manifest.json, index.offline.html,
+index.service.worker.js, index.144x144.png, index.180x180.png,
+index.512x512.png
+El index.wasm NO cambio, no hace falta volver a subirlo.
+
+ACTUALIZACION 2026-12-19 (camiones PNG + rampas por pais):
+- Solo cambio index.pck. Reemplazalo en el repo (archivo grande, igual que subiste los grandes antes).
+- Camiones generados en PNG limpio sin lineas blancas de mal corte.
+- Rampas tipicas por pais en curva suave, el camion no se hunde al pasar.
+- Carroceria subida: gomas grandes de monster truck visibles, sin tapar la boca.
+- Gravedad profesional tipo Hill Climb Racing: camion pesado, ruedas en el suelo, no flota.
+- Fisica realista tipo Hill Climb Racing: suspension suave, traccion en cuestas, curva de torque, resistencia del aire.
+- Sin freno de mano: si sueltas el gas en una pendiente, el camion rueda para atras por gravedad.
+- Pinata de toro en la meta: tocala 3 veces y explota en confeti con premio.
+- Mejoras 4+5: lineas de viento, marcas de goma, luz y clima por pais (nieve, petalos, arena, hojas). Pedales mas grandes y al medio, boton de fuego segun camion.
+- Quitados los carros oxidados del camino.
+- Carros oxidados quitados, polvo detras de las ruedas, gomas nuevas PNG limpias sin linea blanca.
+- Aviso de girar el telefono en vertical. Polvo mas arriba.
+- Paneles con fondo oscuro, sello EN USO movido, HUD con sombra legible.
+- Al pasar la bandera el juego se detiene: nada se mueve detras de la pinata.
+- Arco de meta, pinata nueva con icono de premio, boton de pausa con reiniciar/menu, sombra del camion, movilidad mas suave tipo HCR.
+- Loop circular por pais, mapas mas largos, volteretas con mas giro, interfaces pro y menu de fallo nuevo.
+- Meta nueva PNG plano 2D, loop mas cerca (38% del nivel), botones del panel de fallo corregidos.
+- Capas reorganizadas: matas/palmeras/arboles detras de la tierra, meta mas pequena y bien puesta. QA nivel completo OK.
+- Suspension mas firme anti-hundimiento, salto mas suave, meta baja al suelo, pinata/gema/moneda PNG nuevos generados.
+- Paneles ya no se mezclan, rueda no se hunde visualmente. QA natural hasta meta OK.
